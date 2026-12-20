@@ -1,4 +1,5 @@
 # ⚽ Draft da Várzea
+![Capa do projeto Draft da Várzea](./docs/Capa-README.jpg)
 
 MVP desenvolvido para a disciplina de **Desenvolvimento Front-end Avançado** (Pós-Graduação PUC-Rio).
 
@@ -15,6 +16,7 @@ O **Draft da Várzea** é uma plataforma com identidade visual retrô/pixel-art 
 - **Página 404 (`*`):** Rota personalizada temática (*"Bola Fora! Página não encontrada"*) exibindo o endereço acessado via `useLocation`.
 
 ---
+![Telas do Draft da Várzea](./docs/meio-do-README.jpg)
 
 ## Componentes Reutilizáveis
 
@@ -76,8 +78,8 @@ draft-da-varzea/
 ├── package.json
 └── README.md
 ```
-
 ---
+![Requisitos](./docs/requisitos-README.jpg)
 
 ## Tecnologias Utilizadas
 
@@ -87,6 +89,8 @@ draft-da-varzea/
 - CSS3 (CSS Grid, Flexbox, variáveis CSS e Media Queries para responsividade)
 
 ---
+
+
 
 ## Como Executar o Projeto Localmente
 
@@ -131,3 +135,4 @@ Antes de começar, certifique-se de ter instalados no seu computador:
   ```bash
   npm run lint
   ```
+  ![Encerramento do Draft da Várzea](./docs/obrigado-README.jpg)
